@@ -253,7 +253,7 @@ export default function Dashboard() {
               <div className="flex flex-col items-center justify-center py-8 text-center">
                 <CheckCircle2 className="h-12 w-12 text-green-500 mb-3" />
                 <p className="text-muted-foreground">No upcoming deadlines!</p>
-                <Button variant="link" asChild className="mt-2">
+                <Button variant="ghost" asChild className="mt-2">
                   <Link href="/assignments" data-testid="link-create-assignment">
                     Create an assignment
                   </Link>
@@ -307,7 +307,7 @@ export default function Dashboard() {
               <div className="flex flex-col items-center justify-center py-8 text-center">
                 <Users className="h-12 w-12 text-muted-foreground/50 mb-3" />
                 <p className="text-muted-foreground">No students yet</p>
-                <Button variant="link" asChild className="mt-2">
+                <Button variant="ghost" asChild className="mt-2">
                   <Link href="/students" data-testid="link-add-student">
                     Add your first student
                   </Link>

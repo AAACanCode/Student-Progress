@@ -47,9 +47,9 @@ The schema defines four main entities:
 
 ## External Dependencies
 
-### Database
-- **PostgreSQL**: Required, connection via `DATABASE_URL` environment variable
-- **Session Storage**: connect-pg-simple for session persistence (if sessions enabled)
+### Storage
+- **In-Memory Storage**: Currently using in-memory storage (MemStorage class) for development
+- **PostgreSQL Ready**: Schema defined with Drizzle ORM, can be migrated to PostgreSQL when needed
 
 ### Key Runtime Dependencies
 - **drizzle-orm / drizzle-kit**: Database ORM and migrations

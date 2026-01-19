@@ -395,7 +395,7 @@ export default function StudentDetail() {
             <div className="flex flex-col items-center justify-center py-12 text-center">
               <ClipboardList className="h-12 w-12 text-muted-foreground/50 mb-3" />
               <p className="text-muted-foreground">No assignments created yet</p>
-              <Button variant="link" asChild className="mt-2">
+              <Button variant="ghost" asChild className="mt-2">
                 <Link href="/assignments" data-testid="link-create-assignment">
                   Create an assignment
                 </Link>
